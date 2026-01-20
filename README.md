@@ -25,7 +25,6 @@ While this project does not include a live backend, the interfaces are designed 
 
 - **HTML5**
 - **CSS3**
-- *(Optional)* SQL schema examples (conceptual)
+- SQL schema examples
 - Git & GitHub
 
-## 🖥️ Project Structure
